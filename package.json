@@ -1,0 +1,14 @@
+{
+  "name": "prompt-ripper",
+  "version": "1.0.0",
+  "description": "Extract prompts from SillyTavern chat completion presets into Markdown files",
+  "main": "rip.js",
+  "type": "module",
+  "scripts": {
+    "rip": "node rip.js",
+    "zip": "node zip.js"
+  },
+  "keywords": ["sillytavern", "prompt", "extractor"],
+  "author": "",
+  "license": "MIT"
+}
